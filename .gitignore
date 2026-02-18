@@ -1,0 +1,13 @@
+/vendor/
+composer.phar
+composer.lock
+.DS_Store
+.idea/
+
+# Testing
+/tests/cache/
+.phpunit.cache/
+phpunit.xml
+
+# Static analysis
+.phpstan.cache/
